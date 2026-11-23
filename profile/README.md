@@ -21,13 +21,3 @@ Wagtail is an open source content management system built on Django, with a stro
   <span> | </span>
   <a href="https://wagtail.org/newsletter/">Newsletter</a>
 </div>
-
----
-
-<div align="center">
-
-📣 check out our upcoming [Wagtail Space 2026 conference](https://wagtail.org/wagtail-space-2026/) on 18-20 November 📣
-
-[![Wagtail Space 2026. Online. 20+ talks to choose from. Join the ones that suit you. With a space-themed background, curvature of the planet visible, and the Wagtail bird inside a rocket](https://media.wagtail.org/images/wagtail-space-readme-banner-2026.original.webp)](https://wagtail.org/wagtail-space-2026/)
-
-</div>
